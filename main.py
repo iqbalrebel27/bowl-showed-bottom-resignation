@@ -3,14 +3,15 @@
 
 Writes one line (at most 25 words, at most 200 characters) to
 entry.txt: a house cat formally resigning from living with its human.
-Three micro-violations, filed as a memo, played completely straight.
+One comic turn, filed as a memo, played completely straight: the cat
+has accepted a position next door.
 """
 import os
 from pathlib import Path
 
 TEXT = (
-    "Effective today, I resign: the bowl showed its bottom, "
-    "the door I demanded stayed shut, and you petted me exactly one stroke too many."
+    "I resign effective immediately, having accepted a position next door, "
+    "where cans open punctually and my 6 a.m. yowling is minuted as leadership."
 )
 
 
